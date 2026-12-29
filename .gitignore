@@ -1,0 +1,19 @@
+# Large raw telemetry dataset (exceeds GitHub's 50 MB warning limit)
+daikibo-telemetry-data.json/
+*.json
+*.zip
+
+# Tableau temporary and lock files
+*.twb.bak
+*~.twb
+*.tmp
+Data/
+
+# Microsoft Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
